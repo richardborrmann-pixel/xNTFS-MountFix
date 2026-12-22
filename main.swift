@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-2.0-only
-// Independent MountFix prototype; English review copy of version 1.0.2.
+// Independent MountFix prototype; English review copy of version 1.0.3.
 import AppKit
 import Foundation
 
@@ -190,13 +190,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             button.imagePosition = .imageLeft
             button.title = busy ? " …" : " \(writable)/\(drives.count)"
 
-            button.contentTintColor = busy
-                ? .systemBlue
-                : drives.isEmpty
-                    ? .secondaryLabelColor
-                    : blocked > 0
-                        ? .systemOrange
-                        : .systemGreen
+            button.contentTintColor = nil
 
             button.toolTip = "xNTFS MountFix"
         }
@@ -222,7 +216,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             menu.addItem(item)
         }
 
-        heading("xNTFS MountFix 1.0.2")
+        heading("xNTFS MountFix 1.0.3")
         menu.addItem(.separator())
 
         heading("Writable mounts: \(writable)")

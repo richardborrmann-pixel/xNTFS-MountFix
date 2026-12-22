@@ -1,4 +1,4 @@
-# xNTFS MountFix 1.0.2 — developer review
+# xNTFS MountFix 1.0.3 — developer review
 
 Independent, native Swift/AppKit menu bar prototype for recovering NTFS write access when macOS has selected its read-only NTFS driver rather than xNTFS. This is a proposed contribution for review, not an official xNTFS release, filesystem driver or supported general-purpose recovery tool.
 
@@ -35,3 +35,10 @@ GPL-2.0-only; see LICENSE. This package is intended for review and possible inte
 Upstream: https://github.com/HuanchuanTech/xntfs
 
 See TESTING.md for observed results and the remaining validation plan.
+
+
+## Version 1.0.3 – Appearance Update
+
+- Native Light and Dark Mode menu bar rendering.
+- System-managed foreground colors for icon and counter.
+- No changes to NTFS remount or volume icon recovery logic.
